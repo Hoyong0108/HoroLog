@@ -1,5 +1,18 @@
 {
- "version": "3.2.0",
+ "version": "3.2.0",{
+ "version": "3.3.0",
+ "date": "2026-12-31",
+ "url": "https://github.com/Hoyong0108/HoroLog/releases/download/v3.3.0/HoroLog_Setup_3.3.0.exe",
+ "sha256": "da185541c74998019584468bb1735e68a4f620422a14289b38845d61547a0e06",
+ "notes": [
+  "명함 만들기 (디자인 5종, 가로·세로, 앞뒤 면 선택, QR)",
+  "사이트의 한국어/English 전환과 영문 PDF",
+  "실적의 영문 정보 칸과 AI 영문 추천",
+  "내 소개에 직책, 학과·연구실, 연락처, 주소, 기관 로고 추가"
+ ],
+ "notices": []
+}
+
  "date": "2026-12-31",
  "url": "https://github.com/Hoyong0108/HoroLog/releases/download/v3.2.0/HoroLog_Setup_3.2.0.exe",
  "sha256": "207709732956ddf8ea37bd680ac83df5c5b4f585b4ef796a9e50aefc2d7ebde1",
